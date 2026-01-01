@@ -12,6 +12,8 @@ def done(index):
 
 # mark a todo as done
 def mark_done(index, value=True):
+    if index < 0 or index >= len(todos):
+        return None
     todos[index]["done"] = bool(value)
     return todos[index]
 
