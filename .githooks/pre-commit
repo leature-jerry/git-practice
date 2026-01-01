@@ -1,6 +1,14 @@
 #!/bin/sh
-# pre-commit: 스테이징된 변경에 공백 오류가 있으면 커밋을 막는다
+# pre-commit: 1) 공백 오류 2) 스테이징된 변경의 비밀(gitleaks)을 찾아 막는다
 if ! git diff --cached --check; then
   echo "pre-commit: 위 공백 오류를 고치고 다시 add 한다" >&2
+  exit 1
+fi
+if ! command -v gitleaks >/dev/null 2>&1; then
+  echo "pre-commit: gitleaks 가 없다. 설치해 PATH 에 둔 뒤 다시 커밋한다" >&2
+  exit 1
+fi
+if ! gitleaks git --pre-commit --redact --staged --verbose; then
+  echo "pre-commit: 비밀로 보이는 값이 스테이징돼 있다. 지우고 다시 add 한다" >&2
   exit 1
 fi
