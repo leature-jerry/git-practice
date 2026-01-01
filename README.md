@@ -26,3 +26,5 @@ undone 으로 완료 표시를 되돌린다.
 
 ## 훅
 커밋 전에 git 이 공백 오류를 검사한다.
+
+Run the tests with `python3 -m unittest`.
