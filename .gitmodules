@@ -1,0 +1,3 @@
+[submodule "todo-lib"]
+	path = todo-lib
+	url = ../todo-lib.git
