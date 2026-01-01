@@ -21,7 +21,9 @@ HEALTH = "ok"
 print("health:", HEALTH)
 
 def clear():
+    removed = len(todos)
     todos.clear()
+    return removed
 
 def stats():
     return {"total": len(todos)}
