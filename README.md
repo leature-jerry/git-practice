@@ -23,3 +23,6 @@ undone 으로 완료 표시를 되돌린다.
 ## 커밋 메시지
 첫 줄은 `type: 요약` 으로 쓴다 (feat · fix · docs · chore).
 본문은 빈 줄 다음에 쓰고, 꼬리말(`Co-authored-by` · `Refs`)은 맨 끝에 둔다.
+
+## 훅
+커밋 전에 git 이 공백 오류를 검사한다.
