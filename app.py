@@ -46,3 +46,6 @@ def stats():
 def summary():
     s = stats()
     return f"{s['done']}/{s['total']} done"
+
+VERSION = "0.2.0"
+print("version:", VERSION)
