@@ -9,3 +9,6 @@ print(len(todos))
 def done(index):
     todos[index]["done"] = True
     return todos[index]
+
+def remove(index):
+    return todos.pop(index)
