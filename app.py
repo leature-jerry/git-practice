@@ -39,4 +39,4 @@ def done_count():
     return sum(1 for t in todos if t["done"])
 
 def stats():
-    return {"total": len(todos), "done": done_count()}
+    return {"total": len(todos), "done": done_count(), "ratio": done_count() / count() if todos else 0}
