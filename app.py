@@ -19,3 +19,6 @@ def wip():
     pass
 HEALTH = "ok"
 print("health:", HEALTH)
+
+def clear():
+    todos.clear()
