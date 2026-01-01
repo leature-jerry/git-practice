@@ -3,7 +3,7 @@ from datetime import date
 todos = []
 
 def add(title):
-    todos.append({"title": title, "done": False})
+    todos.append({"title": title.strip(), "done": False})
 print("todos count:", len(todos))
 
 def done(index):
