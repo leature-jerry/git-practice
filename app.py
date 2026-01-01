@@ -40,8 +40,3 @@ def done_count():
 
 def stats():
     return {"total": len(todos), "done": done_count()}
-
-MAX_TODOS = 100
-
-def is_full():
-    return len(todos) >= MAX_TODOS
