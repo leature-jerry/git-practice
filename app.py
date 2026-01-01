@@ -25,3 +25,4 @@ def clear():
 
 def stats():
     return {"total": len(todos)}
+print("debug:", todos)
