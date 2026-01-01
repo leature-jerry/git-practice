@@ -4,3 +4,6 @@
 
 사용법: python3 app.py
 개수 보기: python3 app.py
+
+## 기여
+브랜치를 만들어 작업한다.
