@@ -1,0 +1,9 @@
+
+# <type>(<scope>): <제목>    50자 안쪽 · 마침표 없이
+#   type: feat fix docs chore refactor test
+#
+# 본문: 무엇을 · 왜 바꿨는지. 72자에서 줄을 바꾼다
+#
+# 꼬리말: 본문 아래 빈 줄을 두고 `키: 값` 을 한 줄씩
+#   Co-authored-by: 이름 <메일>
+#   Refs: #이슈번호
