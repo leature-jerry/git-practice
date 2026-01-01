@@ -25,5 +25,8 @@ print("health:", HEALTH)
 def clear():
     todos.clear()
 
+def done_count():
+    return sum(1 for t in todos if t["done"])
+
 def stats():
-    return {"total": len(todos)}
+    return {"total": len(todos), "done": done_count()}
