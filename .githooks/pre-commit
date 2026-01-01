@@ -1,0 +1,6 @@
+#!/bin/sh
+# pre-commit: 스테이징된 변경에 공백 오류가 있으면 커밋을 막는다
+if ! git diff --cached --check; then
+  echo "pre-commit: 위 공백 오류를 고치고 다시 add 한다" >&2
+  exit 1
+fi
