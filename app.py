@@ -10,6 +10,14 @@ def done(index):
     todos[index]["done"] = True
     return todos[index]
 
+# mark a todo as done
+def mark_done(index, value=True):
+    todos[index]["done"] = bool(value)
+    return todos[index]
+
+def undone(index):
+    return mark_done(index, False)
+
 def remove(index):
     if index < 0 or index >= len(todos):
         return None
