@@ -17,3 +17,4 @@ def count():
     return len(todos)
 def wip():
     pass
+HEALTH = "ok"
