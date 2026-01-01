@@ -40,3 +40,7 @@ def done_count():
 
 def stats():
     return {"total": len(todos), "done": done_count(), "open": count() - done_count(), "ratio": done_count() / count() if todos else 0}
+
+def summary():
+    s = stats()
+    return f"{s['done']}/{s['total']} done"
