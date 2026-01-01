@@ -1,0 +1,5 @@
+# line endings: let git decide for text files, keep shell scripts LF everywhere
+* text=auto
+*.sh text eol=lf
+# binary files: no diff, no merge, no line-ending conversion
+*.png binary
