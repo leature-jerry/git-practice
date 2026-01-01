@@ -28,3 +28,8 @@ undone 으로 완료 표시를 되돌린다.
 커밋 전에 git 이 공백 오류를 검사한다.
 
 Run the tests with `python3 -m unittest`.
+
+## 서명 확인하는 법
+
+`git log --show-signature` 로 서명을 보고, `git verify-commit <커밋>` 으로 확인한다.
+서명한 키는 `allowed_signers` 파일에 적힌 사람의 것이어야 한다.
