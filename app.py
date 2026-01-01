@@ -15,3 +15,5 @@ def remove(index):
 
 def count():
     return len(todos)
+def wip():
+    pass
