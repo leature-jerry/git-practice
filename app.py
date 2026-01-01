@@ -11,6 +11,8 @@ def done(index):
     return todos[index]
 
 def remove(index):
+    if index < 0 or index >= len(todos):
+        return None
     return todos.pop(index)
 
 def count():
