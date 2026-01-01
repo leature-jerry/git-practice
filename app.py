@@ -18,3 +18,4 @@ def count():
 def wip():
     pass
 HEALTH = "ok"
+print("health:", HEALTH)
