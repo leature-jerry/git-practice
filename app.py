@@ -5,3 +5,7 @@ todos = []
 def add(title):
     todos.append({"title": title, "done": False})
 print(len(todos))
+
+def done(index):
+    todos[index]["done"] = True
+    return todos[index]
