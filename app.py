@@ -4,7 +4,7 @@ todos = []
 
 def add(title):
     todos.append({"title": title, "done": False})
-print("todos:", len(todos))
+print("todos count:", len(todos))
 
 def done(index):
     todos[index]["done"] = True
