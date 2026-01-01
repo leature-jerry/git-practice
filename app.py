@@ -28,7 +28,7 @@ def count():
 def wip():
     pass
 HEALTH = "ok"
-print("health:", HEALTH)
+print(f"health: {HEALTH}")
 
 def clear():
     removed = len(todos)
