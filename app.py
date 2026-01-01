@@ -31,7 +31,9 @@ HEALTH = "ok"
 print("health:", HEALTH)
 
 def clear():
+    removed = len(todos)
     todos.clear()
+    return removed
 
 def done_count():
     return sum(1 for t in todos if t["done"])
