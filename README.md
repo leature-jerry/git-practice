@@ -19,3 +19,7 @@
 ## 완료 표시
 mark_done 으로 할 일을 완료로 표시한다.
 undone 으로 완료 표시를 되돌린다.
+
+## 커밋 메시지
+첫 줄은 `type: 요약` 으로 쓴다 (feat · fix · docs · chore).
+본문은 빈 줄 다음에 쓰고, 꼬리말(`Co-authored-by` · `Refs`)은 맨 끝에 둔다.
